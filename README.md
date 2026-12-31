@@ -1,16 +1,16 @@
-#  Hello, I'm Irene 👋😎
-### Future Coder | BDS 2027 💻
+# Hello, I'm Irene 👋😎
+### Future Software Engineer | BDS 2027 💻
 
 ## About Me
-Ninazungumza Kiswahili, English, na Error Messages 😂
+I speak English, Swahili, and Error Messages 😂
 
 ## My Skills
 - Coding
-- Debugging (kurekebisha makosa niliyojifanyia mwenyewe)
-- Kuangalia Google kama ni Google 😅
+- Debugging my own mistakes
+- Googling how to Google 😅
 
 ## Funny Quote
-My code works, sijui kwanini, usiguse tafadhali 🙏
+My code works, I don't know why, please don't touch it 🙏
 
-## Let's Connect
-Hii ni repository yangu ya kwanza, soon nitakuwa PRO 🚀
+## My Goal
+This is my first repository. Soon I will be a PRO 🚀
