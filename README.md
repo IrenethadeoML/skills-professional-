@@ -1,4 +1,4 @@
-# # Hello, I'm Irene 👋😎
+#  Hello, I'm Irene 👋😎
 ### Future Coder | BDS 2027 💻
 
 ## About Me
